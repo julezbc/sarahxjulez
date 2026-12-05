@@ -1,6 +1,6 @@
 # Call 05.12.2026 (13 Uhr dt. Zeit): Themen
 
-_Zusammengestellt von Claude für Julez am 2026-12-05 aus dem WhatsApp-Chat „Sarah x Julez 1:1“ (25.11.–04.12.). Im Miro-Board „Sarah × Julez · Social Media Umsetzung“ als Frame „05.12 · Call Sarah × Julez“ unter den A-Folien: https://miro.com/app/board/uXjVEN01nTM=_
+_Zusammengestellt von Claude für Julez am 2026-12-05 aus dem WhatsApp-Chat „Sarah x Julez 1:1“ (25.11.–04.12.) und Hennings Update (`notizen/2026-12-05-update-henning-byv-sales.md`). Im Miro-Board „Sarah × Julez · Social Media Umsetzung“ im Rahmen „Call Julez x Sarah 05.12“, den Julez angelegt hat: https://miro.com/app/board/uXjVEN01nTM=_
 
 **Von Julez angekündigt (Voice 04.12.)**
 1. Rückblick auf die Woche (ca. 30 Min.)
@@ -20,3 +20,5 @@ _Zusammengestellt von Claude für Julez am 2026-12-05 aus dem WhatsApp-Chat „S
 **Kurz-Updates von Sarah:** Founder Summit 2028 (Business-Bühne) sicher · Podcast mit Patrick am 01.12., Türkei-Mastermind 2027 dabei · Call mit Julian · Gate 108 am 22.12. angemeldet
 
 **Termine:** danach Dienstag und Donnerstag, später wieder 1× pro Woche (Vorschlag Julez, 30.11.)
+
+**Aus Hennings Update (ergänzt 2026-12-05):** wichtigster Punkt für Sarah: warum jetzt ein zweiter Funnel-Test, wie passt das zur VSL, ab wann ist erkennbar, ob sich die Ausgaben lohnen · offen: Janas Rolle · Details in `notizen/2026-12-05-update-henning-byv-sales.md`
