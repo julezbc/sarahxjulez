@@ -2,6 +2,8 @@
 
 _Stand 05.12.2026 · Daten per ScrapeCreators (öffentliche Instagram-Daten) von Claude für Julez abgerufen und ausgewertet. Likes, Kommentare und Plays zum Abrufzeitpunkt. **Plays gibt es nur für Reels**, nicht für Karussells und Bilder. Reichweite, Saves und Shares sind öffentlich nicht sichtbar und fehlen hier, die stehen nur in Sarahs Instagram-Insights._
 
+_Ergänzt 05.12.2026 (Julez): Top 10 nach Likes und Top 10 nach Kommentaren von @brandyourvoice liegen als anklickbare Instagram-Einbettungen im Miro-Board „Sarah × Julez · Social Media Umsetzung“, Rahmen „Social media brandyourvoice“._
+
 ## Überblick
 
 | | @brandyourvoice | @sarah.muellersixer |
