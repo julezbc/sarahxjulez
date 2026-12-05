@@ -49,6 +49,7 @@
 - Jahresplanung 2027 (Event-Radar mit recherchierten Terminen, Timeline, Speakerin-Fahrplan, Masterminds, Quartale, Entscheidungen): `firma/jahresplanung-2027.md`, im Miro-Board Folien J0–J6 (Claude für Julez, 2026-11-17)
 
 - Miro-Board Version 2 (19.11.): größer und ausführlicher, 27 Folien Social Media (A00–A26) und 14 Folien Jahresplanung (B00–B12), mit Julez' Änderungen und allem aus WhatsApp: https://miro.com/app/board/uXjVEN01nTM= · WhatsApp-Auswertung: `notizen/2026-11-19-whatsapp-auswertung.md` (Claude für Julez, 2026-11-19)
+- Themen für den Call am 05.12. als Kacheln im Miro-Board (Frame „05.12 · Call Sarah × Julez“ unter den A-Folien): `notizen/2026-12-05-call-themen.md` (Claude für Julez, 2026-12-05)
 
 - Call Sarah & Julez vom 27.11.2026 (Personal Brand, E-Mail-Marketing, Facebook-Gruppe) gespeichert: Action Steps `notizen/2026-11-27-call-todos.md`, Transkript Teil 1 `notizen/2026-11-27-call-personal-brand-transkript.md`, persönlicher Teil getrennt und streng vertraulich in `notizen/2026-11-27-call-personal-brand-transkript-teil-2-persoenlich.md`; Entscheidungen eingetragen (Claude für Julez, 2026-11-27)
 
