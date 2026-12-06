@@ -1,6 +1,6 @@
 # Call 05.12.2026: Zusammenfassung und To-dos (Fassung zum Weitergeben)
 
-_Von Claude für Julez am 06.12.2026 aus `notizen/2026-12-05-call-zusammenfassung.md` erstellt, ohne die vertraulichen Teile. Die offenen To-dos aus früheren Calls sind die, die in den To-do-Notizen noch nicht abgehakt sind; manches davon kann schon erledigt sein._
+_Von Claude für Julez am 06.12.2026 aus `notizen/2026-12-05-call-zusammenfassung.md` erstellt, ohne die vertraulichen Teile._
 
 ## Social Media
 
@@ -79,35 +79,6 @@ _Von Claude für Julez am 06.12.2026 aus `notizen/2026-12-05-call-zusammenfassun
 - [ ] Profiling-Video neu aufnehmen und schicken
 - [ ] Termine für nächste Woche und ab 14.12. schicken
 - [ ] Workshop zum Inner Circle vorschlagen (mit Annabelle und Jana)
-
-## Noch offen aus früheren Calls (nicht abgehakt, bitte prüfen)
-
-**Julez**
-- [ ] Nummer von Stephan (ActiveCampaign) an Sarah (27.11.)
-- [ ] Tool freigeben, das die Inspirations-Profile ausliest (27.11.)
-- [ ] Video von David zu den Bewusstseinsstufen schicken (27.11.)
-- [ ] Content-Methode schriftlich schicken (23.11.)
-- [ ] Beispiel-Reels und Kontakt zu den günstigen Cuttern schicken (23.11.)
-- [ ] Jackys Tool (Reels und Ads aus Rohvideos) zum Testen geben (23.11.)
-- [ ] Alten Telegram-Vortrag suchen und zusammenschreiben, wie man eine Telegram-Community aufbaut (23.11., jetzt wieder aktuell)
-- [ ] Spendengala am 21.12. anfragen, ob Sarah mitkommen kann (23.11.)
-- [ ] Mastermind-Daten 2027 bei Patrick nachhaken (23.11.)
-- [ ] Digistore-Masterminds mit Daniel klären (23.11.)
-- [ ] Buchkontakt an Sarah geben; Pressekontakt Osnur besprechen (05.11.)
-- [ ] 40 under 40 vorantreiben; Forbes Deutschland dranbleiben (05.11.)
-
-**Sarah**
-- [ ] Open Rate und Klickrate der Newsletter beobachten und Julez Bescheid geben (27.11.)
-- [ ] Willkommensstrecke für neue Leads aufsetzen (27.11.)
-- [ ] Linktree für die private Bio: klären, wer ihn anlegt (27.11.)
-- [ ] Test-Reels: dasselbe Reel mit 3 bis 5 Hooks testen (23.11.)
-- [ ] Etwa 3-mal pro Woche Kundenergebnisse in den Storys; in den Storys aufs Webinar hinweisen (23.11.)
-- [ ] Einmal pro Woche live auf Instagram (23.11.)
-- [ ] Produkt- und Verlängerungsdaten an Julez schicken (05.11.)
-- [ ] Ad-Report von Adam an Julez (05.11.)
-
-**Gemeinsam**
-- [ ] Webinar-Dauer festlegen (27.11.)
 
 ## Themen für die nächsten Calls
 
