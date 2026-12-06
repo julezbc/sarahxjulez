@@ -1,88 +1,66 @@
-# Call 05.12.2026: Zusammenfassung und To-dos (Fassung zum Weitergeben)
+# Call 05.12.2026: Zusammenfassung und To-dos
 
-_Von Claude für Julez am 06.12.2026 aus `notizen/2026-12-05-call-zusammenfassung.md` erstellt, ohne die vertraulichen Teile._
+_Fassung zum Weitergeben, nur aus der Call-Zusammenfassung. Erstellt von Claude für Julez, 2026-12-06; Stand der To-dos laut Julez am 06.12._
 
 ## Social Media
 
 **Brand Your Voice auf Instagram**
-- Seit ein paar Tagen wird regelmäßig gepostet. Ziel: etwa zweimal am Tag, wo es geht.
-- Es gibt bisher nur ein Erfolgs-Highlight, der letzte Erfolg darin ist vom 7. März, der Rest von 2024. Für neue Leads wirkt das wenig überzeugend. Deshalb mehrere Highlights anlegen, die nur Erfolge zeigen.
-- Erfolge regelmäßig posten: etwa jeden zweiten Tag Trustpilot-Bewertungen und Erfolge aus der Community als Bildschirmaufnahme. Dasselbe Material lässt sich in Mails und in der Telegram-Gruppe weiterverwenden.
-- Die erfolgreichsten Posts aus dem Analyse-Tool recyceln, gern mit authentischeren Bildern. Das ist für die nächsten Wochen ohnehin geplant (Auswertung: `marketing/instagram-best-performer-2026-12.md`).
-- Aufteilung: DMs beantwortet Sarah selbst, Kommentare macht Julia (Copywriterin).
-- Julez testet gerade Contacta AI, einen KI-Agenten für DMs (6.000 € für 12 Monate, mit Geld-zurück-Versprechen). Danach berichtet sie.
+- Regelmäßiges Posten läuft seit 2 bis 3 Tagen, Ziel etwa zweimal täglich, wo es geht.
+- Bisher nur ein Erfolgs-Highlight mit alten Erfolgen. Mehrere Highlights anlegen, die nur Erfolge zeigen.
+- Etwa jeden zweiten Tag Trustpilot-Bewertungen und Erfolge aus der Community als Screen-Recording posten; auch für E-Mail und Telegram nutzbar.
+- Top-Performer-Posts über das Analyse-Tool recyceln, ggf. mit authentischeren Bildern.
+- DMs macht Sarah, Kommentare Julia.
 
-**Sarahs privates Profil (Personal Brand)**
-- Das Profil ist wieder aktiv. Es fühlt sich noch ungewohnt an, das ist normal.
-- Das Reel wird noch aufs private Profil crossgepostet.
-- Werte-Themen wie Vertrauen, Statussymbole und Konsum sollen künftig dort vorkommen.
+**Privates Profil**
+- Wieder aktiv; das Reel wird noch crossgepostet.
+- Werte-Themen (Vertrauen, Statussymbole, Konsum) sollen dort vorkommen.
 
 **Telegram statt Facebook**
-- Die Facebook-Gruppe ist gestrichen, sie war zu kompliziert. Stattdessen Telegram, Pierre ist einverstanden.
-- Aufbau: ein Channel, in dem nur ihr schreibt (Überblick), plus eine Gruppe zum Austausch mit den Leads.
-- Neue Mitglieder bekommen eine Willkommensnachricht. Julia betreut mit.
-- Die Rauhnächte-Teilnehmerinnen kommen in dieselbe Gruppe, keine zweite. Andre könnte ein schnelles Tool zum Eintragen bauen, die E-Mail-Adressen fließen in den Newsletter. Framing: „kostet sonst z. B. 199 €, jetzt gratis“.
+- Facebook-Gruppe gestrichen, stattdessen Telegram: ein Channel ohne Schreibrechte plus eine Gruppe zum Austausch.
+- Willkommensnachricht für neue Mitglieder, Julia betreut mit.
+- Rauhnächte-Teilnehmerinnen kommen in dieselbe Gruppe. Framing: „kostet sonst z. B. 199 €, jetzt gratis“.
 
 ## Webinar-Funnel und Newsletter
-
-- Wer nach dem Evergreen-Webinar keinen Call bucht, bekommt zuerst 2 bis 3 Mails mit Einladung zum Call, Kundenstimmen und Boni (z. B. längere Laufzeit). Erst danach geht es in die Community. Das übernimmt Pierre.
-- Das Webinar wird auf nächste Woche verschoben, bis der Funnel fertig ist.
-- Der neue Montags-Newsletter von Sarah bekam etwa 50 bis 60 Antworten. Er läuft zusätzlich zum Freitags-Newsletter weiter, künftig auch mit Voices und Videos.
+- Leads ohne Call bekommen nach dem Evergreen-Webinar 2 bis 3 Mails mit Call-Pitch, Testimonials und Boni, erst danach die Community. Pierre übernimmt.
+- Das Webinar ist verschoben, bis der Funnel fertig ist.
+- Der Montags-Newsletter brachte etwa 50 bis 60 Antworten und läuft zusätzlich zum Freitags-Newsletter, künftig auch mit Voices und Videos.
 
 ## Kundenbegleitung
-
-- Die Happiness Calls kommen zurück, 1,5 bis 2 Wochen nach dem Start. Sie senken die Zahl der Rückläufer und bereiten Upsells vor. Ausgesetzt waren sie wegen eines Rollenwechsels, verantwortlich für die Kundinnen ist Jana.
-- Empfehlung: ein wöchentlicher Onboarding-Call (10 Minuten Kursaufbau, dann Fragen). Das hilft auch im Verkauf als Argument.
-- Sarah schätzt die Begleitung auf etwa 9 von 10: 2 bis 3 Live-Meetings pro Woche, Learning Suite mit Chatbot, Feedback zum Profil, die Videomodule werden gestrafft.
-- Weitere Ideen: eine Person nur für Feedback im Kurs, 90 Vorlagen pro Monat, getrennte Theorie- und Praxis-Sessions, ein Miro-Board mit analysierten Pitches.
+- Happiness Calls wieder einführen, 1,5 bis 2 Wochen nach dem Start: weniger Rückläufer, Vorbereitung für Upsells.
+- Wöchentlicher Onboarding-Call (10 Minuten Kursaufbau, dann Fragen), auch als Sales-Argument.
 
 ## Upsell: Inner Circle
+- Statt Membership ein Inner Circle: 4 Gruppencalls im Monat, monatlicher Accountability-Call, 2 Live-Events bzw. VIP-Status, KI-Inhalte, 6k pro Jahr.
+- Vorher über Henning und die Closer klären, was die Leads brauchen.
+- Brand Your AI kann auch Einstieg für Personal Brand und Unternehmerinnen sein: gleiches Produkt, anders geframt.
 
-- Statt einer Membership ein Inner Circle. Vorschlag: 4 Gruppencalls im Monat, ein 30-minütiger Accountability-Call im Monat, 2 Live-Events bzw. VIP-Status, KI-Inhalte. Preis 6k im Jahr, also 500 € im Monat. Monatlich kündbare Memberships funktionieren im Coaching laut Julez nicht.
-- Cross-Sell möglich (Hauptprodukt plus Inner Circle), finanzierbar über Michael. Kundinnen wollen vor allem Nähe.
-- Brand Your AI kann auch der Einstieg für Personal Brand und die neue Zielgruppe Unternehmerinnen sein: gleiches Produkt, anders geframt.
-- Bevor etwas gebaut wird, klären Henning und die Closer, was die Leads wirklich brauchen.
-- **Workshop:** Die Ideen in einem Workshop ausarbeiten, z. B. mit Annabelle und Jana, im Miro-Board.
-
-## Bühnen und Updates
-
-- Die Bewerbungen bei SheSciety und beim Female Future Festival sind raus.
-- Greator: Sarah spricht auf der Yellow Stage (ca. 1.500 Plätze, bestuhlt). Keynote-Coaching ist im Paket. Julez kennt außerdem Manuel Schurchenthaler bzw. seinen Partner für emotionale Keynotes.
-- Weitere Marketing-Bühne im Blick, Kontakt über Daniel oder Patrick Wind.
-- Founder Summit: Sarah hat statt der Masterclass nach einem Bühnenplatz 2028 gefragt, der Vertrag von Danny ist da.
-- Der Podcast mit Patrick lief sehr gut, der Erscheinungstermin ist noch offen. Sarah geht mit René zur Mastermind.
-- Am 8.12. kurzer Call mit Claudio von Gate 108.
-- Das Second Brain fürs Team ist fertig (mit Andre gebaut), vor allem damit Julia besser mit Content arbeiten kann.
+## Bühnen
+- Bewerbungen bei SheSciety und Female Future Festival sind raus.
+- Greator: Yellow Stage, Keynote-Coaching im Paket.
+- Founder Summit: Bühnenslot 2028 angefragt, Vertrag ist da.
 
 ## Entschieden
-
 - Telegram statt Facebook-Gruppe
-- Nach dem Webinar zuerst 2 bis 3 Mails mit Einladung zum Call, erst danach die Community
+- Nach dem Webinar zuerst 2 bis 3 Pitch-Mails, dann Community
 - Calls: nächste Woche Dienstag und Donnerstag, ab 14.12. jeden Dienstag
 
-## Offene To-dos aus diesem Call
+## To-dos
 
 **Sarah**
-- [ ] Jan und Pierre fragen, wie weit die Mails nach dem Evergreen-Webinar sind
+- [ ] Jan und Pierre nach dem Stand der Mails nach dem Evergreen-Webinar fragen
 - [ ] Patrick fragen, wann der Podcast erscheint
 - [ ] Kontakt der Visagistin an Julez weiterleiten
 - [ ] Analyse-Tool und Recycling-Hinweise an Julia geben
 - [ ] Reel aufs private Profil crossposten
 - [ ] Daniel nach einem Kontakt für die Marketing-Bühne fragen
 - [ ] Happiness Calls wieder starten
-- [ ] Erfolgs-Highlights auf Instagram anlegen
+- [ ] Brainstorming bzw. Workshop zum Upsell-Produkt (z. B. mit Annabelle und Jana)
 
 **Julez**
-- [ ] Manuel Schurchenthaler fragen, ob er oder sein Partner noch Keynote-Coaching macht
-- [ ] Miro-Board mit den Pitch-Analysen schicken
-- [ ] Wenn es passt: Kurszugang freigeben und den Ablauf des Onboarding-Calls teilen
-- [ ] Profiling-Video neu aufnehmen und schicken
-- [ ] Termine für nächste Woche und ab 14.12. schicken
-- [ ] Workshop zum Inner Circle vorschlagen (mit Annabelle und Jana)
+- [ ] Manuel Schurchenthaler (Keynote-Coaching): Soll ich das Intro machen?
+- [ ] Ggf. Kurszugang freigeben und Onboarding-Call-Struktur teilen
+- [x] Miro-Board mit Pitch-Analysen geschickt
+- [x] Profiling-Video geschickt
+- [x] Termine geschickt
 
-## Themen für die nächsten Calls
-
-- **Janas Rolle:** Was genau ist ihre Aufgabe, damit nicht zwei Leute parallel am selben Bereich arbeiten (das hat auch Henning als offen genannt)?
-- **Aufgaben neu verteilen:** Was kann Sarah abgeben, damit sie nicht ständig mitdenken muss? Wer übernimmt Happiness Calls, Onboarding-Call und die Telegram-Gruppe?
-- **Abläufe optimieren:** Wie kommen Ideen in einen festen Kanal, und wer setzt sie um? Langfristig: braucht es eine Head-of-Project-Rolle?
-- **Workshop Inner Circle** mit Annabelle und Jana: Termin und Vorbereitung.
+**Frage an Sarah:** Konntest du schon mit Stephan von ActiveCampaign sprechen?
