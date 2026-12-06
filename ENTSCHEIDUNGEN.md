@@ -24,3 +24,9 @@ Format: `- <Datum> — Wir haben <WAS> entschieden, weil <GRUND>. (<Name>)`
 - 2026-11-27 — Wir haben entschieden, für die Lead-Community **zuerst eine Facebook-Gruppe zu testen** statt Telegram, weil die Zielgruppe (Frauen 35–45) laut Pierre eher auf Facebook ist (Einschätzung, keine geprüfte Zahl). Wenn es nicht zündet, wechseln wir auf Telegram. Bei Webinaren bleiben WhatsApp-Gruppen. (Sarah und Julez)
 - 2026-11-27 — Wir haben die **5 Säulen von Sarahs Personal Brand** bestätigt: Verkaufspsychologie und Worte, Gedanken zur Realität (Mindset), Haltung und Klartext, selbstbestimmtes Leben, Sarahs Geschichte. Auf dem Personal-Brand-Profil gilt: weniger posten, dafür hochwertig. (Sarah und Julez)
 
+
+## Aus dem Call vom 05.12.2026 (Quelle: `notizen/2026-12-05-call-zusammenfassung.md`)
+
+- 2026-12-05 — Wir haben entschieden, die **Facebook-Gruppe zu canceln und die Lead-Community auf Telegram** aufzubauen (Channel ohne Schreibrechte plus Gruppe zum Austausch; Rauhnächte-Teilnehmer in dieselbe Gruppe), weil Facebook zu kompliziert war. Pierre ist einverstanden. Ersetzt die Entscheidung vom 27.11. (Sarah und Julez)
+- 2026-12-05 — Wir haben entschieden, dass Leads nach dem Evergreen-Webinar ohne gebuchten Call zuerst **2 bis 3 Pitch-Mails** (Call-Pitch, Testimonials, Boni) bekommen und erst danach die Community, weil sonst zu viele nach dem Webinar abspringen. Pierre setzt um. (Sarah und Julez)
+- 2026-12-05 — Wir haben entschieden: **nächste Woche zwei Calls (Dienstag und Donnerstag), ab 14.12. wöchentlich dienstags**. (Sarah und Julez)

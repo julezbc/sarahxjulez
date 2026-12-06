@@ -66,3 +66,4 @@ Wird beim Interview automatisch ergänzt.
 - [Action Steps aus dem Call 27.11.2026](notizen/2026-11-27-call-todos.md) — Webinar 17.01., Newsletter 2-mal pro Woche, Facebook-Gruppe, Personal Brand auf Instagram (Julez, vertraulich)
 - [Call 27.11.2026, Transkript Teil 1](notizen/2026-11-27-call-personal-brand-transkript.md) — Personal Brand, E-Mail-Marketing, Facebook-Gruppe (Julez, vertraulich)
 - [Call 27.11.2026, Transkript Teil 2 (persönlich)](notizen/2026-11-27-call-personal-brand-transkript-teil-2-persoenlich.md) — **streng vertraulich**, nicht an Copywriterin oder Team weitergeben (Julez)
+- [Call 05.12.2026, Zusammenfassung](notizen/2026-12-05-call-zusammenfassung.md) — Pitch-Mails nach Webinar, Telegram statt Facebook, Erfolgs-Highlights, Happiness Calls, Inner Circle 6k/Jahr, nächste Schritte (Julez, vertraulich)

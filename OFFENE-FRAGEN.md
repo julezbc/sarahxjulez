@@ -46,7 +46,9 @@ _(noch keine)_
 - [Social Media] **Test-Reel-Strategie:** Wie setzt man sie zügig um (Bezug: Test-Reels mit Podcast-Snippets aus dem Workshop vom 12.11., `notizen/2026-11-12-workshop-klarheit-zusammenfassung.md`), und wie kann Claude dabei helfen? — eingetragen von Sarah, 2026-11-15
 - [Social Media] **Community für Leads:** Telegram, Facebook-Gruppe oder andere Plattform? (Pierre, 18.11.; Thema im Call am 20.11.) — eingetragen von Claude für Julez, 2026-11-19
   - _Ergänzung (Claude für Julez, 2026-11-27): Im Call vom 27.11. entschieden: zuerst Facebook-Gruppe testen, sonst Telegram. Siehe `ENTSCHEIDUNGEN.md`._
+  - _Ergänzung (Claude für Julez, 2026-12-06): Im Call vom 05.12. geändert: Facebook-Gruppe gecancelt, jetzt Telegram._
 - [Social Media] **TikTok** parallel zu Instagram mit den Sprech-Reels, jetzt oder später? (Sarah, 19.11.) — eingetragen von Claude für Julez, 2026-11-19
 - [Buch] **Verlag oder Self-Publishing**, und mit wem (Next Level Verlag, Yvonne Kraus, Anton)? Manuskript fast fertig. — eingetragen von Claude für Julez, 2026-11-19
 - [Marketing] **Live-Webinar 17.01.2027:** Wie lange (2 oder 2,5 Stunden)? Gibt es eine Wiederholung, oder schadet sie den Sales Calls? — eingetragen von Claude für Julez, 2026-11-27
 - [E-Mail] **Montags-Serie:** Startet sie am Mo, 30.11.? An welchem Tag kommt die zweite Mail (bisher Freitag)? Im Transkript unklar. — eingetragen von Claude für Julez, 2026-11-27
+- [Angebot] **Inner Circle als Upsell für Brand Your Voice:** 6k/Jahr (Vorschlag Julez) oder ca. 3k (Sarahs Idee)? Bedarf vorher über Henning und die Closer klären; Brainstorming mit Jana bzw. Annabelle. — eingetragen von Claude für Julez, 2026-12-06
