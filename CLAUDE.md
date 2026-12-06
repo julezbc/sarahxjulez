@@ -31,4 +31,4 @@ Deutsch, per Du.
 - Erst prüfen, dann sagen — auch „ich habe keinen Zugriff“.
 - Nichts löschen oder überschreiben, was die andere geschrieben hat; ergänzen mit Name und Datum.
 - Entscheidungen mit Begründung in `ENTSCHEIDUNGEN.md` festhalten.
-- Zusammenfassungen und To-dos (z. B. aus Calls) immer direkt WhatsApp-tauglich ausgeben: in einem Codeblock zum Kopieren, *fett* mit Sternchen, Aufzählungen mit •, keine Markdown-Überschriften oder Tabellen. (Julez, 2026-12-06)
+- Zusammenfassungen und To-dos (z. B. aus Calls) immer direkt WhatsApp-tauglich ausgeben: normaler Text ohne Codeblock, ohne Sternchen und ohne Markdown (keine Überschriften, Tabellen, Checkboxen), Überschriften als einfache Zeile mit Emoji, Aufzählungen mit •. (Julez, 2026-12-06)
